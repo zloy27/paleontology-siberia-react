@@ -1,0 +1,137 @@
+.about {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    gap: 54px;
+    padding-block: 78px;
+    padding-inline: max(24px, calc((100% - 1180px) / 2));
+    border-top: 1px solid rgb(74 45 31 / 16%);
+    background-color: #F1DEC2;
+    color: #2F211B;
+    font-family: Arimo, Arial, sans-serif;
+
+    &__subtitle {
+        margin-bottom: 10px;
+        color: #B66F38;
+        font-size: 0.6875rem;
+        line-height: 1.15;
+        font-weight: 700;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+    }
+
+    &__title {
+        margin-bottom: 16px;
+        font-size: clamp(2rem, 4vw, 3.25rem);
+        line-height: 1.02;
+        font-weight: 700;
+        letter-spacing: -0.04em;
+    }
+
+    &__description {
+        color: #5E4639;
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+
+    &__facts {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        margin: 28px 0 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    &__fact {
+        padding: 22px;
+        border-radius: 16px;
+        background-color: rgb(255 250 242 / 70%);
+    }
+
+    &__fact-title {
+        font-size: 1.0625rem;
+        line-height: 1.15;
+    }
+
+    &__fact-text {
+        margin-top: 6px;
+        color: #5E4639;
+        font-size: 0.75rem;
+        line-height: 1.45;
+    }
+
+    &__delivery {
+        padding: 34px;
+        border-radius: 22px;
+        background-color: #7B4326;
+        color: #FFF8EC;
+    }
+
+    &__delivery-title {
+        font-size: 1.875rem;
+        line-height: 1.15;
+        font-weight: 400;
+    }
+
+    &__delivery-list {
+        display: grid;
+        gap: 18px;
+        margin: 26px 0 0;
+        padding: 0 0 0 12px;
+        color: #F2DFCF;
+        font-size: 0.875rem;
+        line-height: 1.5;
+        list-style: none;
+    }
+
+    @media (max-width: 56.25rem) {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+    }
+
+    @media (max-width: 38.75rem) {
+        padding-block: 40px;
+        padding-inline: 20px;
+
+        &__title {
+            line-height: 1.08;
+        }
+
+        &__description {
+            font-size: 0.9375rem;
+            line-height: 1.53;
+        }
+
+        &__facts {
+            gap: 10px;
+            margin-top: 22px;
+        }
+
+        &__fact {
+            padding: 14px;
+            border-radius: 12px;
+            overflow-wrap: anywhere;
+        }
+
+        &__fact-title {
+            font-size: 0.9375rem;
+            font-weight: 700;
+        }
+
+        &__delivery {
+            padding: 22px 18px;
+            border-radius: 14px;
+        }
+
+        &__delivery-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        &__delivery-list {
+            gap: 13px;
+            margin-top: 15px;
+            padding-left: 0;
+        }
+    }
+}
