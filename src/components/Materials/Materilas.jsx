@@ -1,7 +1,15 @@
+import whiteMaterial from '../../../assets/imagens/gallery-white.jpg';
+import yellowMaterial from '../../../assets/imagens/material-yellow.jpg';
+import brownMaterial from '../../../assets/imagens/gallery-brown.jpg';
+import crackedMaterial from '../../../assets/imagens/material-cracked.jpg';
 import './Materials.scss';
 
 function MaterialCard(props){
-    return <div className="materials__card">{props.label}</div>
+    return (
+        <a className="materials__card" href={props.href} target="_blank" rel="noopener">
+            {props.label}
+        </a>
+    )
 };
 
 export default function materials(){
@@ -20,10 +28,10 @@ export default function materials(){
                 </p>
             </div>
             <div className="materials__colors">
-                <MaterialCard label="Белый и светлый"/>
-                <MaterialCard label="Желтый"/>
-                <MaterialCard label="Коричневый"/>
-                <MaterialCard label="Треснувший и ломаный"/>
+                <MaterialCard label="Белый и светлый" href={whiteMaterial}/>
+                <MaterialCard label="Желтый" href={yellowMaterial}/>
+                <MaterialCard label="Коричневый" href={brownMaterial}/>
+                <MaterialCard label="Треснувший и ломаный" href={crackedMaterial}/>
             </div>
         </section>
     ) 
