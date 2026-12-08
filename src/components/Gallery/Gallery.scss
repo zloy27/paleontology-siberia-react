@@ -42,6 +42,17 @@
         border-radius: 12px;
         background-color: #F7EAD5;
         box-shadow: 0 6px 14px rgb(47 33 27 / 12%);
+
+        @media (hover: hover){
+            transition: transform 0.15s ease-in, box-shadow 0.15s ease;
+
+            &:hover{
+                transform: translateY(-3px);
+                box-shadow:
+                    0 2px 3px rgb(47 33 27 / 20%),
+                    0 7px 12px rgb(47 33 27 / 22%);
+            }
+        }
     }
     &__open{
         display: block;
