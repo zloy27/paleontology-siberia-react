@@ -13,7 +13,7 @@ function ProcessStep(props){
 export default function Process(){
     return (
         <section className="process" id='process'>
-            <h2 className="process__title">Узнайте цену по фотографиям</h2>
+            <h2 className="process__title">Как продать бивень мамонта</h2>
             <p className="process__p">
                 Отправьте материал с нескольких ракурсов — предварительную цену дадим за 10–15 минут.
             </p>
