@@ -13,7 +13,6 @@ export default function About() {
     return (
         <section className="about" id="about">
             <div className="about__company">
-                <p className="about__subtitle">03 · О компании</p>
                 <h2 className="about__title">Работаем напрямую, без посредников</h2>
                 <p className="about__description">
                     «Палеонтология Сибири» работает с бивнем и зубами мамонта с 2007 года.

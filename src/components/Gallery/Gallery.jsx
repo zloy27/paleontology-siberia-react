@@ -47,7 +47,6 @@ export default function Gallery(){
         <section className="gallery" id='gallery'>
             <div className="gallery__head">
                 <div>
-                    <p className="gallery__subtitle">04 · Галерея</p>
                     <h2 className="gallery__title">Наши приобретения и производство</h2>
                 </div>
                 <p className="gallery__lead">Цельные бивни, фрагменты и срезы материала из наших приобретений.</p>
