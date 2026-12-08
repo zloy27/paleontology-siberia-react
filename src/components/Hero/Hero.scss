@@ -263,5 +263,11 @@
         &__call {
             width: 100%;
         }
+
+        &__characteristics {
+            flex-direction: column;
+            flex-wrap: nowrap;
+            gap: 0.5rem;
+        }
     }
 }
